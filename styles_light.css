@@ -1,0 +1,192 @@
+/* ================= Base Reset ================= */
+
+body,
+.stApp {
+    font-family: "Inter", "Segoe UI", "Roboto", "Helvetica Neue", "Arial", "Noto Color Emoji", "Apple Color Emoji", "Segoe UI Emoji", sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+
+/* ================= Theme ================= */
+
+:root {
+    --bg-main: #ffffff;
+    --bg-card: #f9f9f9;
+    --border-main: #d1d5db;
+    --text-main: #111827;
+    --text-muted: #6b7280;
+    --success: #065f46;
+    --warning: #92400e;
+    --info: #1e40af;
+    --radius-lg: 14px;
+}
+
+
+/* ================= App ================= */
+
+.stApp {
+    background: var(--bg-main);
+    color: var(--text-main);
+    font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+
+/* ================= Headings ================= */
+
+h2 {
+    font-size: 32px;
+    font-weight: 800;
+    text-align: center;
+    color: var(--text-main);
+    margin-bottom: 4px;
+}
+
+.header-sub {
+    text-align: center;
+    color: var(--text-muted);
+    font-size: 14px;
+    margin-bottom: 24px;
+}
+
+
+/* ================= Section Title ================= */
+
+.section-title {
+    font-size: 18px;
+    font-weight: 700;
+    text-align: center;
+    margin: 26px 0 18px;
+    color: var(--text-main);
+}
+
+
+/* ================= Divider ================= */
+
+hr {
+    border: none;
+    height: 1px;
+    background: var(--border-main);
+    margin: 28px 0;
+}
+
+
+/* ================= Form Card ================= */
+
+[data-testid="stForm"] {
+    background: var(--bg-card);
+    padding: 36px;
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--border-main);
+}
+
+
+/* ================= Labels ================= */
+
+label {
+    font-weight: 600;
+    color: var(--text-main);
+    font-size: 14px;
+}
+
+
+/* ================= Select Boxes ================= */
+
+div[data-baseweb="select"]>div {
+    background: #ffffff;
+    border-radius: 8px;
+    border: 1px solid var(--border-main);
+    transition: border 0.2s ease;
+}
+
+div[data-baseweb="select"]>div:hover {
+    border-color: #000000;
+}
+
+div[data-baseweb="select"]>div:focus-within {
+    border-color: #000000;
+    box-shadow: none;
+}
+
+
+/* ================= Button ================= */
+
+button[kind="primary"] {
+    background: #000000;
+    color: #ffffff;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 700;
+    padding: 12px 24px;
+    border: none;
+    margin-top: 12px;
+}
+
+button[kind="primary"]:hover {
+    background: #1f2933;
+}
+
+
+/* ================= Result Box ================= */
+
+.result-box {
+    background: #ffffff;
+    border: 1px solid var(--border-main);
+    border-left: 6px solid #000000;
+    border-radius: var(--radius-lg);
+    padding: 24px;
+    margin-top: 20px;
+}
+
+
+/* ================= Alerts ================= */
+
+.stSuccess {
+    background-color: #ecfdf5;
+    border-left: 4px solid var(--success);
+    color: var(--success);
+}
+
+.stWarning {
+    background-color: #fffbeb;
+    border-left: 4px solid var(--warning);
+    color: var(--warning);
+}
+
+.stInfo {
+    background-color: #eff6ff;
+    border-left: 4px solid var(--info);
+    color: var(--info);
+}
+
+
+/* ================= Sidebar ================= */
+
+section[data-testid="stSidebar"] {
+    background: #f3f4f6;
+    border-right: 1px solid var(--border-main);
+}
+
+
+/* ================= Tables ================= */
+
+.stDataFrame {
+    border: 1px solid var(--border-main);
+    border-radius: 8px;
+}
+
+
+/* ================= Footer Text ================= */
+
+.footer-note {
+    font-size: 13px;
+    color: var(--text-muted);
+    margin-top: 10px;
+}
+
+
+/* ===============================
+   Recommended Suggestions (Light)
+================================ */

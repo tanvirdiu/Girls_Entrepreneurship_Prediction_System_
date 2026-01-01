@@ -1,0 +1,257 @@
+/* ================== Animations ================== */
+
+body,
+.stApp {
+    font-family: "Inter", "Segoe UI", "Roboto", "Helvetica Neue", "Arial", "Noto Color Emoji", "Apple Color Emoji", "Segoe UI Emoji", sans-serif;
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(14px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes glow {
+    0% {
+        box-shadow: 0 0 0 rgba(96, 165, 250, 0);
+    }
+    50% {
+        box-shadow: 0 0 26px rgba(96, 165, 250, 0.45);
+    }
+    100% {
+        box-shadow: 0 0 0 rgba(96, 165, 250, 0);
+    }
+}
+
+
+/* ================== Theme Tokens ================== */
+
+:root {
+    --bg-main: #020617;
+    --bg-card: rgba(255, 255, 255, 0.06);
+    --text-main: #f8fafc;
+    --text-muted: #94a3b8;
+    --text-label: #e2e8f0;
+    --text-value: #020617;
+    --primary: #60a5fa;
+    --accent: #22d3ee;
+    --success: #22c55e;
+    --warning: #f59e0b;
+    --border-soft: rgba(255, 255, 255, 0.14);
+    --radius-xl: 22px;
+}
+
+
+/* ================== App Background ================== */
+
+.stApp {
+    background: radial-gradient(1200px 600px at 10% -10%, rgba(30, 58, 138, 0.25), transparent), radial-gradient(1000px 600px at 90% 10%, rgba(14, 165, 233, 0.18), transparent), linear-gradient(180deg, #020617, #020617);
+    color: var(--text-main);
+    animation: fadeUp 0.7s ease-out;
+}
+
+
+/* ================== Sidebar ================== */
+
+section[data-testid="stSidebar"] {
+    background: linear-gradient(180deg, #020617, #020617);
+    border-right: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+section[data-testid="stSidebar"] * {
+    color: #e5e7eb !important;
+}
+
+section[data-testid="stSidebar"] label {
+    color: #c7d2fe !important;
+    font-weight: 600;
+}
+
+
+/* ================== Titles ================== */
+
+h2 {
+    font-size: 36px;
+    font-weight: 900;
+    text-align: center;
+    letter-spacing: -0.6px;
+    background: linear-gradient(90deg, #93c5fd, #22d3ee);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: fadeUp 0.8s ease-out;
+}
+
+.header-sub {
+    text-align: center;
+    color: var(--text-muted);
+    font-size: 14px;
+    margin-top: -6px;
+    margin-bottom: 30px;
+}
+
+
+/* ================== Section Titles ================== */
+
+.section-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--text-main);
+    margin-bottom: 18px;
+    letter-spacing: 0.3px;
+}
+
+
+/* ================== Form Card ================== */
+
+[data-testid="stForm"] {
+    background: var(--bg-card);
+    backdrop-filter: blur(14px);
+    padding: 44px;
+    border-radius: var(--radius-xl);
+    border: 1px solid var(--border-soft);
+    animation: fadeUp 0.9s ease-out;
+}
+
+
+/* ================== Labels ================== */
+
+label {
+    color: var(--text-label) !important;
+    font-weight: 600;
+    font-size: 14px;
+    letter-spacing: 0.2px;
+}
+
+
+/* ================== Select Boxes ================== */
+
+div[data-baseweb="select"]>div {
+    background: #f8fafc;
+    color: var(--text-value);
+    border-radius: 14px;
+    border: 1px solid var(--border-soft);
+    min-height: 48px;
+    transition: border-color 0.25s ease;
+}
+
+div[data-baseweb="select"] span {
+    color: var(--text-value) !important;
+    font-weight: 500;
+}
+
+div[data-baseweb="select"]:hover>div {
+    border-color: var(--primary);
+}
+
+
+/* ================== Buttons ================== */
+
+button[kind="primary"] {
+    height: 56px;
+    border-radius: 999px;
+    font-size: 16px;
+    font-weight: 800;
+    letter-spacing: 0.4px;
+    background: linear-gradient(135deg, #60a5fa, #22d3ee);
+    border: none;
+    color: #020617;
+    animation: glow 3s infinite;
+    transition: transform 0.25s ease;
+}
+
+button[kind="primary"]:hover {
+    transform: scale(1.04);
+}
+
+
+/* ================== Result Box ================== */
+
+.result-box {
+    margin-top: 26px;
+    padding: 34px;
+    border-radius: var(--radius-xl);
+    background: linear-gradient( 135deg, rgba(15, 118, 110, 0.35), rgba(255, 255, 255, 0.04));
+    border-left: 6px solid var(--primary);
+    color: #f8fafc;
+    animation: fadeUp 1s ease-out;
+}
+
+
+/* ================== Status Variants ================== */
+
+.result-high {
+    border-left-color: var(--success);
+}
+
+.result-mid {
+    border-left-color: var(--primary);
+}
+
+.result-low {
+    border-left-color: var(--warning);
+}
+
+
+/* ================== Divider ================== */
+
+hr {
+    border: none;
+    height: 1px;
+    margin: 36px 0;
+    background: linear-gradient( to right, transparent, rgba(96, 165, 250, 0.6), transparent);
+}
+
+
+/* ================== Footer Text ================== */
+
+.footer-note {
+    margin-top: 12px;
+    font-size: 13px;
+    color: var(--text-muted);
+}
+
+
+/* ===============================
+   Recommended Suggestions (Dark)
+================================ */
+
+h3 {
+    margin-top: 24px;
+    font-weight: 700;
+    color: #e5e7eb;
+}
+
+ul {
+    margin-top: 12px;
+    padding-left: 0;
+}
+
+ul li {
+    list-style: none;
+    background: rgba(255, 255, 255, 0.06);
+    border-left: 5px solid #22d3ee;
+    padding: 14px 18px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    font-size: 15px;
+    color: #f3f4f6;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.45);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+ul li::before {
+    content: "✔";
+    color: #22d3ee;
+    font-weight: 700;
+    margin-right: 10px;
+}
+
+ul li:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 26px rgba(0, 0, 0, 0.65);
+}
